@@ -1,0 +1,15 @@
+programming
+    - imperative
+    - declarive
+
+React
+    - SPA - single page Application
+    - JSX - javascript xml
+    - Componets
+        - function
+        - return one thing
+        - jsx code
+        - default export
+            - named
+            - default - one in one file
+        - capitalized, kebabCase
